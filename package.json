@@ -1,0 +1,52 @@
+{
+  "name": "ssh-fast-deploy",
+  "version": "1.0.0",
+  "description": "一键打包本地文件并通过SSH部署到远程服务器 — 适用于前端/静态站点的快速发布",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "ssh-deploy": "./bin/cli.js",
+    "sfp": "./bin/cli.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node test/run.js"
+  },
+  "keywords": [
+    "ssh",
+    "deploy",
+    "upload",
+    "sftp",
+    "zip",
+    "fast-deploy",
+    "frontend-deploy",
+    "static-site",
+    "ci-cd"
+  ],
+  "author": "webwlx",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wlxweb/ssh-fast-deploy"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "commander": "^12.1.0",
+    "fs-extra": "^11.2.0",
+    "ora": "^8.1.1",
+    "ssh2": "^1.16.0"
+  }
+}

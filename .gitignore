@@ -1,0 +1,6 @@
+node_modules/
+.upload.zip
+.deployrc.json
+test/temp/
+*.log
+.DS_Store
